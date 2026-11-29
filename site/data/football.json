@@ -92,14 +92,6 @@
   "next_round": [
    {
     "ag": null,
-    "away": "Bahia",
-    "date": "2026-11-29T00:00:00Z",
-    "hg": null,
-    "home": "Botafogo",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
     "away": "Flamengo",
     "date": "2026-11-29T19:00:00Z",
     "hg": null,
@@ -216,16 +208,16 @@
    },
    {
     "draw": 12,
-    "ga": 46,
-    "gd": 4,
-    "gf": 50,
+    "ga": 47,
+    "gd": 5,
+    "gf": 52,
     "lost": 10,
     "move": 0,
-    "played": 36,
-    "points": 54,
+    "played": 37,
+    "points": 57,
     "position": 6,
     "team": "Bahia",
-    "won": 14
+    "won": 15
    },
    {
     "draw": 10,
@@ -320,12 +312,12 @@
    },
    {
     "draw": 10,
-    "ga": 58,
-    "gd": -11,
-    "gf": 47,
-    "lost": 15,
+    "ga": 60,
+    "gd": -12,
+    "gf": 48,
+    "lost": 16,
     "move": -3,
-    "played": 36,
+    "played": 37,
     "points": 43,
     "position": 14,
     "team": "Botafogo",
@@ -1671,30 +1663,6 @@
   "matchday": 11,
   "name": "Premier League",
   "next_round": [
-   {
-    "ag": null,
-    "away": "Coventry City",
-    "date": "2026-11-28T15:00:00Z",
-    "hg": null,
-    "home": "Leeds United",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
-    "away": "Brentford",
-    "date": "2026-11-28T15:00:00Z",
-    "hg": null,
-    "home": "Man United",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
-    "away": "Aston Villa",
-    "date": "2026-11-28T17:30:00Z",
-    "hg": null,
-    "home": "Ipswich Town",
-    "status": "TIMED"
-   },
    {
     "ag": null,
     "away": "Liverpool",
