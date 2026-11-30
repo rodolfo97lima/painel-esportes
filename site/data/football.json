@@ -5,109 +5,195 @@
    "goleadas": [],
    "zebras": [
     {
-     "loser": "Santos",
-     "loser_pos": 7,
-     "score": "2-0",
-     "winner": "Grêmio",
-     "winner_pos": 18
+     "loser": "Palmeiras",
+     "loser_pos": 2,
+     "score": "3-0",
+     "winner": "Chapecoense",
+     "winner_pos": 20
+    },
+    {
+     "loser": "Bragantino",
+     "loser_pos": 9,
+     "score": "1-0",
+     "winner": "Internacional",
+     "winner_pos": 17
+    },
+    {
+     "loser": "Paranaense",
+     "loser_pos": 5,
+     "score": "3-0",
+     "winner": "Mirassol",
+     "winner_pos": 15
     }
    ]
   },
   "last_round": [
    {
-    "ag": 1,
-    "away": "Flamengo",
-    "date": "2026-11-21T19:30:00Z",
-    "hg": 1,
-    "home": "Palmeiras",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Coritiba",
-    "date": "2026-11-21T20:30:00Z",
-    "hg": 0,
-    "home": "Bahia",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Cruzeiro",
-    "date": "2026-11-22T00:00:00Z",
-    "hg": 1,
+    "ag": 0,
+    "away": "Palmeiras",
+    "date": "2026-11-24T21:00:00Z",
+    "hg": 3,
     "home": "Chapecoense",
     "status": "FINISHED"
    },
    {
-    "ag": 2,
+    "ag": 1,
     "away": "Clube do Remo",
-    "date": "2026-11-22T19:00:00Z",
-    "hg": 4,
-    "home": "Paranaense",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "Mirassol",
-    "date": "2026-11-22T21:30:00Z",
-    "hg": 1,
-    "home": "Fluminense",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "Vasco da Gama",
-    "date": "2026-11-22T22:30:00Z",
-    "hg": 1,
-    "home": "Bragantino",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 5,
-    "away": "Vitória",
-    "date": "2026-11-23T22:30:00Z",
-    "hg": 2,
-    "home": "Internacional",
+    "date": "2026-11-26T23:00:00Z",
+    "hg": 3,
+    "home": "São Paulo",
     "status": "FINISHED"
    },
    {
     "ag": 1,
-    "away": "São Paulo",
-    "date": "2026-11-23T23:00:00Z",
+    "away": "Cruzeiro",
+    "date": "2026-11-27T23:00:00Z",
+    "hg": 0,
+    "home": "Fluminense",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 2,
+    "away": "Bahia",
+    "date": "2026-11-29T00:00:00Z",
     "hg": 1,
     "home": "Botafogo",
     "status": "FINISHED"
    },
    {
     "ag": 2,
-    "away": "Grêmio",
-    "date": "2026-11-24T00:00:00Z",
-    "hg": 0,
-    "home": "Santos",
+    "away": "Flamengo",
+    "date": "2026-11-29T19:00:00Z",
+    "hg": 2,
+    "home": "Coritiba",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 3,
+    "away": "Santos",
+    "date": "2026-11-29T19:00:00Z",
+    "hg": 2,
+    "home": "Vitória",
     "status": "FINISHED"
    },
    {
     "ag": 1,
-    "away": "Corinthians",
-    "date": "2026-11-25T23:00:00Z",
-    "hg": 1,
-    "home": "Mineiro",
+    "away": "Grêmio",
+    "date": "2026-11-29T21:30:00Z",
+    "hg": 3,
+    "home": "Corinthians",
     "status": "FINISHED"
-   }
-  ],
-  "matchday": 36,
-  "name": "Brasileirão Série A",
-  "next_round": [
+   },
+   {
+    "ag": 0,
+    "away": "Bragantino",
+    "date": "2026-11-29T21:30:00Z",
+    "hg": 1,
+    "home": "Internacional",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 0,
+    "away": "Paranaense",
+    "date": "2026-11-29T21:30:00Z",
+    "hg": 3,
+    "home": "Mirassol",
+    "status": "FINISHED"
+   },
    {
     "ag": 2,
     "away": "Vasco da Gama",
     "date": "2026-11-29T22:30:00Z",
     "hg": 0,
     "home": "Mineiro",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    }
   ],
-  "settled": false,
+  "matchday": 37,
+  "name": "Brasileirão Série A",
+  "next_round": [
+   {
+    "ag": null,
+    "away": "São Paulo",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": null,
+    "home": "Paranaense",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Mineiro",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": null,
+    "home": "Bahia",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Fluminense",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": null,
+    "home": "Bragantino",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Internacional",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": null,
+    "home": "Cruzeiro",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Chapecoense",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": null,
+    "home": "Flamengo",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Mirassol",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": null,
+    "home": "Grêmio",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Coritiba",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": null,
+    "home": "Palmeiras",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Corinthians",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": null,
+    "home": "Clube do Remo",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Botafogo",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": null,
+    "home": "Santos",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Vitória",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": null,
+    "home": "Vasco da Gama",
+    "status": "TIMED"
+   }
+  ],
+  "settled": true,
   "table": [
    {
     "draw": 9,
@@ -193,7 +279,7 @@
     "gd": 1,
     "gf": 54,
     "lost": 12,
-    "move": 2,
+    "move": 1,
     "played": 37,
     "points": 53,
     "position": 7,
@@ -219,7 +305,7 @@
     "gd": 4,
     "gf": 46,
     "lost": 15,
-    "move": -1,
+    "move": 0,
     "played": 37,
     "points": 50,
     "position": 9,
@@ -232,7 +318,7 @@
     "gd": -3,
     "gf": 49,
     "lost": 15,
-    "move": 3,
+    "move": 0,
     "played": 37,
     "points": 50,
     "position": 10,
@@ -245,7 +331,7 @@
     "gd": 1,
     "gf": 43,
     "lost": 15,
-    "move": -1,
+    "move": 0,
     "played": 37,
     "points": 48,
     "position": 11,
@@ -258,7 +344,7 @@
     "gd": -11,
     "gf": 43,
     "lost": 15,
-    "move": 0,
+    "move": 1,
     "played": 37,
     "points": 46,
     "position": 12,
@@ -271,7 +357,7 @@
     "gd": -13,
     "gf": 44,
     "lost": 17,
-    "move": 2,
+    "move": 1,
     "played": 37,
     "points": 44,
     "position": 13,
@@ -284,7 +370,7 @@
     "gd": 0,
     "gf": 44,
     "lost": 15,
-    "move": 3,
+    "move": 2,
     "played": 37,
     "points": 44,
     "position": 14,
@@ -297,7 +383,7 @@
     "gd": -7,
     "gf": 42,
     "lost": 15,
-    "move": -1,
+    "move": 0,
     "played": 37,
     "points": 44,
     "position": 15,
@@ -310,7 +396,7 @@
     "gd": -12,
     "gf": 48,
     "lost": 16,
-    "move": -5,
+    "move": -4,
     "played": 37,
     "points": 43,
     "position": 16,
@@ -323,7 +409,7 @@
     "gd": -7,
     "gf": 42,
     "lost": 16,
-    "move": -1,
+    "move": 0,
     "played": 37,
     "points": 41,
     "position": 17,

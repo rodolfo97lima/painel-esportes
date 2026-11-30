@@ -84,8 +84,30 @@
  },
  "football": {
   "BSA": {
-   "matchday": 35,
+   "matchday": 37,
    "table_cur": {
+    "Bahia": 6,
+    "Botafogo": 16,
+    "Bragantino": 9,
+    "Chapecoense": 20,
+    "Clube do Remo": 19,
+    "Corinthians": 14,
+    "Coritiba": 12,
+    "Cruzeiro": 3,
+    "Flamengo": 1,
+    "Fluminense": 4,
+    "Grêmio": 18,
+    "Internacional": 17,
+    "Mineiro": 8,
+    "Mirassol": 15,
+    "Palmeiras": 2,
+    "Paranaense": 5,
+    "Santos": 7,
+    "São Paulo": 11,
+    "Vasco da Gama": 10,
+    "Vitória": 13
+   },
+   "table_prev": {
     "Bahia": 6,
     "Botafogo": 12,
     "Bragantino": 9,
@@ -106,28 +128,6 @@
     "São Paulo": 11,
     "Vasco da Gama": 10,
     "Vitória": 14
-   },
-   "table_prev": {
-    "Bahia": 6,
-    "Botafogo": 11,
-    "Bragantino": 8,
-    "Chapecoense": 20,
-    "Clube do Remo": 19,
-    "Corinthians": 17,
-    "Coritiba": 12,
-    "Cruzeiro": 3,
-    "Flamengo": 1,
-    "Fluminense": 4,
-    "Grêmio": 18,
-    "Internacional": 16,
-    "Mineiro": 7,
-    "Mirassol": 14,
-    "Palmeiras": 2,
-    "Paranaense": 5,
-    "Santos": 9,
-    "São Paulo": 10,
-    "Vasco da Gama": 13,
-    "Vitória": 15
    }
   },
   "CL": {
