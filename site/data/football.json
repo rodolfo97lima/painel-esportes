@@ -1246,92 +1246,106 @@
  "PD": {
   "code": "PD",
   "highlights": {
-   "goleadas": [],
-   "zebras": []
+   "goleadas": [
+    {
+     "loser": "Deportivo",
+     "score": "5-1",
+     "winner": "Barça"
+    }
+   ],
+   "zebras": [
+    {
+     "loser": "Real Betis",
+     "loser_pos": 4,
+     "score": "1-0",
+     "winner": "Rayo Vallecano",
+     "winner_pos": 14
+    }
+   ]
   },
   "last_round": [
    {
-    "ag": 1,
-    "away": "Espanyol",
-    "date": "2026-11-20T20:00:00Z",
-    "hg": 0,
-    "home": "Athletic",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Deportivo",
-    "date": "2026-11-21T13:00:00Z",
-    "hg": 3,
-    "home": "Alavés",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Valencia",
-    "date": "2026-11-21T15:15:00Z",
-    "hg": 0,
-    "home": "Rayo Vallecano",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Real Betis",
-    "date": "2026-11-21T17:30:00Z",
+    "ag": 3,
+    "away": "Santander",
+    "date": "2026-11-27T20:00:00Z",
     "hg": 1,
-    "home": "Sevilla FC",
+    "home": "Levante",
     "status": "FINISHED"
    },
    {
     "ag": 1,
-    "away": "Celta",
-    "date": "2026-11-21T20:00:00Z",
-    "hg": 2,
-    "home": "Real Madrid",
+    "away": "Rayo Vallecano",
+    "date": "2026-11-28T13:00:00Z",
+    "hg": 0,
+    "home": "Real Betis",
     "status": "FINISHED"
    },
    {
-    "ag": 2,
-    "away": "Villarreal",
-    "date": "2026-11-22T13:00:00Z",
+    "ag": 4,
+    "away": "Athletic",
+    "date": "2026-11-28T15:15:00Z",
     "hg": 3,
-    "home": "Barça",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Real Sociedad",
-    "date": "2026-11-22T15:15:00Z",
-    "hg": 3,
-    "home": "Santander",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "Málaga",
-    "date": "2026-11-22T17:30:00Z",
-    "hg": 1,
-    "home": "Osasuna",
+    "home": "Málaga",
     "status": "FINISHED"
    },
    {
     "ag": 3,
     "away": "Atleti",
-    "date": "2026-11-22T20:00:00Z",
-    "hg": 0,
-    "home": "Getafe",
+    "date": "2026-11-28T17:30:00Z",
+    "hg": 2,
+    "home": "Elche",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 2,
+    "away": "Alavés",
+    "date": "2026-11-28T20:00:00Z",
+    "hg": 1,
+    "home": "Real Madrid",
     "status": "FINISHED"
    },
    {
     "ag": 1,
-    "away": "Elche",
-    "date": "2026-11-23T20:00:00Z",
+    "away": "Osasuna",
+    "date": "2026-11-29T13:00:00Z",
     "hg": 1,
-    "home": "Levante",
+    "home": "Valencia",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 5,
+    "away": "Barça",
+    "date": "2026-11-29T15:15:00Z",
+    "hg": 1,
+    "home": "Deportivo",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 2,
+    "away": "Villarreal",
+    "date": "2026-11-29T17:30:00Z",
+    "hg": 1,
+    "home": "Celta",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 4,
+    "away": "Sevilla FC",
+    "date": "2026-11-29T20:00:00Z",
+    "hg": 2,
+    "home": "Real Sociedad",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 0,
+    "away": "Getafe",
+    "date": "2026-11-30T20:00:00Z",
+    "hg": 0,
+    "home": "Espanyol",
     "status": "FINISHED"
    }
   ],
-  "matchday": 13,
+  "matchday": 14,
   "name": "La Liga",
   "next_round": [
    {
@@ -1343,7 +1357,7 @@
     "status": "TIMED"
    }
   ],
-  "settled": false,
+  "settled": true,
   "table": [
    {
     "draw": 0,
@@ -1429,7 +1443,7 @@
     "gd": -10,
     "gf": 23,
     "lost": 6,
-    "move": 3,
+    "move": 0,
     "played": 14,
     "points": 20,
     "position": 7,
@@ -1442,7 +1456,7 @@
     "gd": 4,
     "gf": 19,
     "lost": 4,
-    "move": -1,
+    "move": 0,
     "played": 13,
     "points": 19,
     "position": 8,
@@ -1455,7 +1469,7 @@
     "gd": 1,
     "gf": 20,
     "lost": 5,
-    "move": 3,
+    "move": 0,
     "played": 14,
     "points": 19,
     "position": 9,
@@ -1468,7 +1482,7 @@
     "gd": 2,
     "gf": 21,
     "lost": 6,
-    "move": -2,
+    "move": 0,
     "played": 14,
     "points": 18,
     "position": 10,
@@ -1477,28 +1491,28 @@
    },
    {
     "draw": 4,
-    "ga": 24,
-    "gd": -10,
-    "gf": 14,
-    "lost": 6,
-    "move": 5,
-    "played": 14,
-    "points": 16,
-    "position": 11,
-    "team": "Osasuna",
-    "won": 4
-   },
-   {
-    "draw": 3,
     "ga": 14,
     "gd": 0,
     "gf": 14,
     "lost": 6,
-    "move": 1,
-    "played": 13,
-    "points": 15,
-    "position": 12,
+    "move": 0,
+    "played": 14,
+    "points": 16,
+    "position": 11,
     "team": "Espanyol",
+    "won": 4
+   },
+   {
+    "draw": 4,
+    "ga": 24,
+    "gd": -10,
+    "gf": 14,
+    "lost": 6,
+    "move": 1,
+    "played": 14,
+    "points": 16,
+    "position": 12,
+    "team": "Osasuna",
     "won": 4
    },
    {
@@ -1507,7 +1521,7 @@
     "gd": -5,
     "gf": 17,
     "lost": 5,
-    "move": -4,
+    "move": -1,
     "played": 14,
     "points": 15,
     "position": 13,
@@ -1520,7 +1534,7 @@
     "gd": -6,
     "gf": 16,
     "lost": 6,
-    "move": 0,
+    "move": 2,
     "played": 13,
     "points": 15,
     "position": 14,
@@ -1533,7 +1547,7 @@
     "gd": -2,
     "gf": 12,
     "lost": 5,
-    "move": -4,
+    "move": -1,
     "played": 14,
     "points": 13,
     "position": 15,
@@ -1546,11 +1560,24 @@
     "gd": -11,
     "gf": 10,
     "lost": 7,
-    "move": 3,
+    "move": 1,
     "played": 14,
     "points": 13,
     "position": 16,
     "team": "Valencia",
+    "won": 3
+   },
+   {
+    "draw": 4,
+    "ga": 21,
+    "gd": -13,
+    "gf": 8,
+    "lost": 7,
+    "move": 1,
+    "played": 14,
+    "points": 13,
+    "position": 17,
+    "team": "Getafe",
     "won": 3
    },
    {
@@ -1559,25 +1586,12 @@
     "gd": -7,
     "gf": 18,
     "lost": 6,
-    "move": 0,
+    "move": -3,
     "played": 14,
     "points": 12,
-    "position": 17,
+    "position": 18,
     "team": "Levante",
     "won": 2
-   },
-   {
-    "draw": 3,
-    "ga": 21,
-    "gd": -13,
-    "gf": 8,
-    "lost": 7,
-    "move": -3,
-    "played": 13,
-    "points": 12,
-    "position": 18,
-    "team": "Getafe",
-    "won": 3
    },
    {
     "draw": 5,
@@ -1585,7 +1599,7 @@
     "gd": -7,
     "gf": 17,
     "lost": 7,
-    "move": -1,
+    "move": 0,
     "played": 14,
     "points": 11,
     "position": 19,

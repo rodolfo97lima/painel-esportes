@@ -210,8 +210,30 @@
    }
   },
   "PD": {
-   "matchday": 13,
+   "matchday": 14,
    "table_cur": {
+    "Alavés": 9,
+    "Athletic": 8,
+    "Atleti": 2,
+    "Barça": 1,
+    "Celta": 15,
+    "Deportivo": 13,
+    "Elche": 19,
+    "Espanyol": 11,
+    "Getafe": 17,
+    "Levante": 18,
+    "Málaga": 20,
+    "Osasuna": 12,
+    "Rayo Vallecano": 14,
+    "Real Betis": 4,
+    "Real Madrid": 3,
+    "Real Sociedad": 6,
+    "Santander": 7,
+    "Sevilla FC": 5,
+    "Valencia": 16,
+    "Villarreal": 10
+   },
+   "table_prev": {
     "Alavés": 9,
     "Athletic": 8,
     "Atleti": 3,
@@ -232,28 +254,6 @@
     "Sevilla FC": 6,
     "Valencia": 17,
     "Villarreal": 10
-   },
-   "table_prev": {
-    "Alavés": 12,
-    "Athletic": 7,
-    "Atleti": 3,
-    "Barça": 1,
-    "Celta": 11,
-    "Deportivo": 9,
-    "Elche": 18,
-    "Espanyol": 13,
-    "Getafe": 15,
-    "Levante": 17,
-    "Málaga": 20,
-    "Osasuna": 16,
-    "Rayo Vallecano": 14,
-    "Real Betis": 4,
-    "Real Madrid": 2,
-    "Real Sociedad": 5,
-    "Santander": 10,
-    "Sevilla FC": 6,
-    "Valencia": 19,
-    "Villarreal": 8
    }
   },
   "PL": {
