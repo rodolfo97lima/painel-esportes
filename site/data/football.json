@@ -1728,14 +1728,6 @@
   "next_round": [
    {
     "ag": null,
-    "away": "Ipswich Town",
-    "date": "2026-12-01T20:00:00Z",
-    "hg": null,
-    "home": "Coventry City",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
     "away": "Sunderland",
     "date": "2026-12-02T19:30:00Z",
     "hg": null,
@@ -1807,7 +1799,7 @@
     "status": "TIMED"
    }
   ],
-  "settled": true,
+  "settled": false,
   "table": [
    {
     "draw": 2,
@@ -1979,43 +1971,43 @@
     "won": 3
    },
    {
+    "draw": 0,
+    "ga": 24,
+    "gd": -9,
+    "gf": 15,
+    "lost": 8,
+    "move": 0,
+    "played": 13,
+    "points": 15,
+    "position": 14,
+    "team": "Coventry City",
+    "won": 5
+   },
+   {
     "draw": 3,
     "ga": 17,
     "gd": -5,
     "gf": 12,
     "lost": 6,
-    "move": 3,
+    "move": 2,
     "played": 12,
     "points": 12,
-    "position": 14,
+    "position": 15,
     "team": "Nottingham",
     "won": 3
    },
    {
     "draw": 3,
-    "ga": 24,
-    "gd": -7,
+    "ga": 26,
+    "gd": -9,
     "gf": 17,
-    "lost": 6,
-    "move": 1,
-    "played": 12,
-    "points": 12,
-    "position": 15,
-    "team": "Ipswich Town",
-    "won": 3
-   },
-   {
-    "draw": 0,
-    "ga": 24,
-    "gd": -11,
-    "gf": 13,
-    "lost": 8,
-    "move": -2,
-    "played": 12,
+    "lost": 7,
+    "move": 0,
+    "played": 13,
     "points": 12,
     "position": 16,
-    "team": "Coventry City",
-    "won": 4
+    "team": "Ipswich Town",
+    "won": 3
    },
    {
     "draw": 5,
