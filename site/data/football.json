@@ -1341,15 +1341,28 @@
     "won": 7
    },
    {
+    "draw": 5,
+    "ga": 21,
+    "gd": 1,
+    "gf": 22,
+    "lost": 5,
+    "move": 2,
+    "played": 15,
+    "points": 20,
+    "position": 7,
+    "team": "Alavés",
+    "won": 5
+   },
+   {
     "draw": 2,
     "ga": 33,
     "gd": -10,
     "gf": 23,
     "lost": 6,
-    "move": 0,
+    "move": -1,
     "played": 14,
     "points": 20,
-    "position": 7,
+    "position": 8,
     "team": "Santander",
     "won": 6
    },
@@ -1359,24 +1372,11 @@
     "gd": 4,
     "gf": 19,
     "lost": 4,
-    "move": 0,
+    "move": -1,
     "played": 13,
     "points": 19,
-    "position": 8,
-    "team": "Athletic",
-    "won": 5
-   },
-   {
-    "draw": 4,
-    "ga": 19,
-    "gd": 1,
-    "gf": 20,
-    "lost": 5,
-    "move": 0,
-    "played": 14,
-    "points": 19,
     "position": 9,
-    "team": "Alavés",
+    "team": "Athletic",
     "won": 5
    },
    {
@@ -1393,14 +1393,14 @@
     "won": 5
    },
    {
-    "draw": 4,
-    "ga": 14,
+    "draw": 5,
+    "ga": 16,
     "gd": 0,
-    "gf": 14,
+    "gf": 16,
     "lost": 6,
     "move": 0,
-    "played": 14,
-    "points": 16,
+    "played": 15,
+    "points": 17,
     "position": 11,
     "team": "Espanyol",
     "won": 4
