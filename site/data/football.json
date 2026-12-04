@@ -2,139 +2,39 @@
  "BSA": {
   "code": "BSA",
   "highlights": {
-   "goleadas": [],
-   "zebras": [
+   "goleadas": [
     {
-     "loser": "Palmeiras",
-     "loser_pos": 2,
-     "score": "3-0",
-     "winner": "Chapecoense",
-     "winner_pos": 20
-    },
-    {
-     "loser": "Bragantino",
-     "loser_pos": 8,
-     "score": "1-0",
-     "winner": "Internacional",
-     "winner_pos": 18
-    },
-    {
-     "loser": "Paranaense",
-     "loser_pos": 6,
-     "score": "3-0",
-     "winner": "Mirassol",
-     "winner_pos": 15
+     "loser": "Botafogo",
+     "score": "4-0",
+     "winner": "Santos"
     }
-   ]
+   ],
+   "zebras": []
   },
   "last_round": [
-   {
-    "ag": 0,
-    "away": "Palmeiras",
-    "date": "2026-11-24T21:00:00Z",
-    "hg": 3,
-    "home": "Chapecoense",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Clube do Remo",
-    "date": "2026-11-26T23:00:00Z",
-    "hg": 3,
-    "home": "São Paulo",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Cruzeiro",
-    "date": "2026-11-27T23:00:00Z",
-    "hg": 0,
-    "home": "Fluminense",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Bahia",
-    "date": "2026-11-29T00:00:00Z",
-    "hg": 1,
-    "home": "Botafogo",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Flamengo",
-    "date": "2026-11-29T19:00:00Z",
-    "hg": 2,
-    "home": "Coritiba",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 3,
-    "away": "Santos",
-    "date": "2026-11-29T19:00:00Z",
-    "hg": 2,
-    "home": "Vitória",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Grêmio",
-    "date": "2026-11-29T21:30:00Z",
-    "hg": 3,
-    "home": "Corinthians",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "Bragantino",
-    "date": "2026-11-29T21:30:00Z",
-    "hg": 1,
-    "home": "Internacional",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "Paranaense",
-    "date": "2026-11-29T21:30:00Z",
-    "hg": 3,
-    "home": "Mirassol",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Vasco da Gama",
-    "date": "2026-11-29T22:30:00Z",
-    "hg": 0,
-    "home": "Mineiro",
-    "status": "FINISHED"
-   }
-  ],
-  "matchday": 37,
-  "name": "Brasileirão Série A",
-  "next_round": [
    {
     "ag": 1,
     "away": "São Paulo",
     "date": "2026-12-03T00:30:00Z",
     "hg": 1,
     "home": "Paranaense",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    },
    {
-    "ag": 2,
+    "ag": 1,
     "away": "Mineiro",
     "date": "2026-12-03T00:30:00Z",
     "hg": 2,
     "home": "Bahia",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    },
    {
-    "ag": 0,
+    "ag": 1,
     "away": "Fluminense",
     "date": "2026-12-03T00:30:00Z",
     "hg": 2,
     "home": "Bragantino",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    },
    {
     "ag": 2,
@@ -142,7 +42,15 @@
     "date": "2026-12-03T00:30:00Z",
     "hg": 3,
     "home": "Cruzeiro",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
+   },
+   {
+    "ag": 0,
+    "away": "Chapecoense",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": 0,
+    "home": "Flamengo",
+    "status": "FINISHED"
    },
    {
     "ag": 0,
@@ -150,18 +58,45 @@
     "date": "2026-12-03T00:30:00Z",
     "hg": 1,
     "home": "Grêmio",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    },
    {
     "ag": 1,
     "away": "Coritiba",
     "date": "2026-12-03T00:30:00Z",
-    "hg": 0,
+    "hg": 1,
     "home": "Palmeiras",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
+   },
+   {
+    "ag": 3,
+    "away": "Corinthians",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": 0,
+    "home": "Clube do Remo",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 0,
+    "away": "Botafogo",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": 4,
+    "home": "Santos",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 0,
+    "away": "Vitória",
+    "date": "2026-12-03T00:30:00Z",
+    "hg": 3,
+    "home": "Vasco da Gama",
+    "status": "FINISHED"
    }
   ],
-  "settled": false,
+  "matchday": 38,
+  "name": "Brasileirão Série A",
+  "next_round": [],
+  "settled": true,
   "table": [
    {
     "draw": 10,
@@ -177,36 +112,36 @@
     "won": 24
    },
    {
-    "draw": 11,
+    "draw": 12,
     "ga": 30,
-    "gd": 34,
-    "gf": 64,
-    "lost": 6,
+    "gd": 35,
+    "gf": 65,
+    "lost": 5,
     "move": 0,
     "played": 38,
-    "points": 74,
+    "points": 75,
     "position": 2,
     "team": "Palmeiras",
     "won": 21
    },
    {
-    "draw": 7,
+    "draw": 6,
     "ga": 52,
-    "gd": 10,
-    "gf": 62,
+    "gd": 11,
+    "gf": 63,
     "lost": 10,
     "move": 0,
     "played": 38,
-    "points": 70,
+    "points": 72,
     "position": 3,
     "team": "Cruzeiro",
-    "won": 21
+    "won": 22
    },
    {
     "draw": 9,
     "ga": 45,
-    "gd": 12,
-    "gf": 57,
+    "gd": 13,
+    "gf": 58,
     "lost": 11,
     "move": 0,
     "played": 38,
@@ -247,7 +182,7 @@
     "gd": 5,
     "gf": 58,
     "lost": 12,
-    "move": 1,
+    "move": 0,
     "played": 38,
     "points": 56,
     "position": 7,
@@ -256,8 +191,8 @@
    },
    {
     "draw": 8,
-    "ga": 42,
-    "gd": 6,
+    "ga": 43,
+    "gd": 5,
     "gf": 48,
     "lost": 15,
     "move": 1,
@@ -286,7 +221,7 @@
     "gd": 1,
     "gf": 46,
     "lost": 14,
-    "move": -3,
+    "move": -2,
     "played": 38,
     "points": 52,
     "position": 10,
@@ -307,29 +242,29 @@
     "won": 13
    },
    {
-    "draw": 10,
-    "ga": 54,
-    "gd": -10,
-    "gf": 44,
-    "lost": 15,
-    "move": 1,
-    "played": 38,
-    "points": 49,
-    "position": 12,
-    "team": "Coritiba",
-    "won": 13
-   },
-   {
     "draw": 11,
     "ga": 44,
     "gd": 3,
     "gf": 47,
     "lost": 15,
-    "move": 3,
+    "move": 2,
+    "played": 38,
+    "points": 47,
+    "position": 12,
+    "team": "Corinthians",
+    "won": 12
+   },
+   {
+    "draw": 11,
+    "ga": 55,
+    "gd": -11,
+    "gf": 44,
+    "lost": 15,
+    "move": -1,
     "played": 38,
     "points": 47,
     "position": 13,
-    "team": "Corinthians",
+    "team": "Coritiba",
     "won": 12
    },
    {
@@ -338,25 +273,12 @@
     "gd": -16,
     "gf": 44,
     "lost": 18,
-    "move": 0,
+    "move": -1,
     "played": 38,
     "points": 44,
     "position": 14,
     "team": "Vitória",
     "won": 12
-   },
-   {
-    "draw": 11,
-    "ga": 50,
-    "gd": -8,
-    "gf": 42,
-    "lost": 16,
-    "move": 3,
-    "played": 38,
-    "points": 44,
-    "position": 15,
-    "team": "Grêmio",
-    "won": 11
    },
    {
     "draw": 11,
@@ -372,12 +294,25 @@
     "won": 11
    },
    {
+    "draw": 11,
+    "ga": 50,
+    "gd": -8,
+    "gf": 42,
+    "lost": 16,
+    "move": 2,
+    "played": 38,
+    "points": 44,
+    "position": 16,
+    "team": "Grêmio",
+    "won": 11
+   },
+   {
     "draw": 10,
     "ga": 64,
     "gd": -16,
     "gf": 48,
     "lost": 17,
-    "move": -5,
+    "move": -1,
     "played": 38,
     "points": 43,
     "position": 17,
@@ -385,14 +320,14 @@
     "won": 11
    },
    {
-    "draw": 12,
-    "ga": 51,
-    "gd": -7,
+    "draw": 11,
+    "ga": 52,
+    "gd": -8,
     "gf": 44,
-    "lost": 16,
+    "lost": 17,
     "move": -1,
     "played": 38,
-    "points": 42,
+    "points": 41,
     "position": 18,
     "team": "Internacional",
     "won": 10
@@ -1592,110 +1527,176 @@
  "PL": {
   "code": "PL",
   "highlights": {
-   "goleadas": [
-    {
-     "loser": "Man United",
-     "score": "4-0",
-     "winner": "Brentford"
-    }
-   ],
+   "goleadas": [],
    "zebras": []
   },
   "last_round": [
    {
-    "ag": 2,
-    "away": "Chelsea",
-    "date": "2026-11-27T20:00:00Z",
-    "hg": 3,
-    "home": "Nottingham",
+    "ag": 0,
+    "away": "Ipswich Town",
+    "date": "2026-12-01T20:00:00Z",
+    "hg": 2,
+    "home": "Coventry City",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 1,
+    "away": "Sunderland",
+    "date": "2026-12-02T19:30:00Z",
+    "hg": 2,
+    "home": "Liverpool",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 1,
+    "away": "Nottingham",
+    "date": "2026-12-02T19:30:00Z",
+    "hg": 1,
+    "home": "Hull City",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 1,
+    "away": "Crystal Palace",
+    "date": "2026-12-02T19:30:00Z",
+    "hg": 2,
+    "home": "Chelsea",
     "status": "FINISHED"
    },
    {
     "ag": 0,
-    "away": "Coventry City",
-    "date": "2026-11-28T15:00:00Z",
-    "hg": 3,
-    "home": "Leeds United",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 4,
-    "away": "Brentford",
-    "date": "2026-11-28T15:00:00Z",
-    "hg": 0,
-    "home": "Man United",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Aston Villa",
-    "date": "2026-11-28T17:30:00Z",
+    "away": "Leeds United",
+    "date": "2026-12-02T19:30:00Z",
     "hg": 2,
-    "home": "Ipswich Town",
+    "home": "Man City",
     "status": "FINISHED"
    },
    {
     "ag": 1,
-    "away": "Liverpool",
-    "date": "2026-11-29T12:00:00Z",
-    "hg": 1,
-    "home": "Everton",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Bournemouth",
-    "date": "2026-11-29T14:05:00Z",
-    "hg": 1,
-    "home": "Fulham",
+    "away": "Everton",
+    "date": "2026-12-02T20:15:00Z",
+    "hg": 2,
+    "home": "Aston Villa",
     "status": "FINISHED"
    },
    {
     "ag": 1,
-    "away": "Newcastle",
-    "date": "2026-11-29T14:05:00Z",
-    "hg": 0,
-    "home": "Brighton Hove",
+    "away": "Arsenal",
+    "date": "2026-12-02T20:15:00Z",
+    "hg": 1,
+    "home": "Brentford",
     "status": "FINISHED"
    },
    {
-    "ag": 2,
-    "away": "Tottenham",
-    "date": "2026-11-29T14:05:00Z",
-    "hg": 0,
-    "home": "Sunderland",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 3,
-    "away": "Hull City",
-    "date": "2026-11-29T14:05:00Z",
+    "ag": 1,
+    "away": "Man United",
+    "date": "2026-12-02T20:15:00Z",
     "hg": 2,
-    "home": "Crystal Palace",
+    "home": "Newcastle",
     "status": "FINISHED"
    },
    {
-    "ag": 2,
-    "away": "Man City",
-    "date": "2026-11-29T16:30:00Z",
-    "hg": 2,
-    "home": "Arsenal",
+    "ag": 0,
+    "away": "Brighton Hove",
+    "date": "2026-12-02T20:15:00Z",
+    "hg": 0,
+    "home": "Bournemouth",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 1,
+    "away": "Fulham",
+    "date": "2026-12-03T20:00:00Z",
+    "hg": 1,
+    "home": "Tottenham",
     "status": "FINISHED"
    }
   ],
-  "matchday": 12,
+  "matchday": 13,
   "name": "Premier League",
   "next_round": [
    {
     "ag": null,
+    "away": "Liverpool",
+    "date": "2026-12-05T12:30:00Z",
+    "hg": null,
+    "home": "Chelsea",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Coventry City",
+    "date": "2026-12-05T15:00:00Z",
+    "hg": null,
+    "home": "Man United",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Ipswich Town",
+    "date": "2026-12-05T15:00:00Z",
+    "hg": null,
+    "home": "Leeds United",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Hull City",
+    "date": "2026-12-05T15:00:00Z",
+    "hg": null,
+    "home": "Bournemouth",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Crystal Palace",
+    "date": "2026-12-05T15:00:00Z",
+    "hg": null,
+    "home": "Aston Villa",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Brighton Hove",
+    "date": "2026-12-05T17:30:00Z",
+    "hg": null,
+    "home": "Nottingham",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Man City",
+    "date": "2026-12-05T20:00:00Z",
+    "hg": null,
+    "home": "Brentford",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Sunderland",
+    "date": "2026-12-06T14:00:00Z",
+    "hg": null,
+    "home": "Newcastle",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
     "away": "Fulham",
-    "date": "2026-12-03T20:00:00Z",
+    "date": "2026-12-06T14:00:00Z",
+    "hg": null,
+    "home": "Everton",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Arsenal",
+    "date": "2026-12-06T16:30:00Z",
     "hg": null,
     "home": "Tottenham",
     "status": "TIMED"
    }
   ],
-  "settled": false,
+  "settled": true,
   "table": [
    {
     "draw": 3,
@@ -1716,7 +1717,7 @@
     "gd": 10,
     "gf": 26,
     "lost": 3,
-    "move": 1,
+    "move": 0,
     "played": 13,
     "points": 26,
     "position": 2,
@@ -1742,7 +1743,7 @@
     "gd": 16,
     "gf": 26,
     "lost": 4,
-    "move": -2,
+    "move": -1,
     "played": 13,
     "points": 23,
     "position": 4,
@@ -1789,15 +1790,28 @@
     "won": 5
    },
    {
+    "draw": 4,
+    "ga": 12,
+    "gd": 3,
+    "gf": 15,
+    "lost": 4,
+    "move": 0,
+    "played": 13,
+    "points": 19,
+    "position": 8,
+    "team": "Tottenham",
+    "won": 5
+   },
+   {
     "draw": 1,
     "ga": 24,
     "gd": 0,
     "gf": 24,
     "lost": 6,
-    "move": 0,
+    "move": 2,
     "played": 13,
     "points": 19,
-    "position": 8,
+    "position": 9,
     "team": "Chelsea",
     "won": 6
    },
@@ -1807,10 +1821,10 @@
     "gd": -1,
     "gf": 18,
     "lost": 4,
-    "move": 4,
+    "move": 2,
     "played": 13,
     "points": 19,
-    "position": 9,
+    "position": 10,
     "team": "Newcastle",
     "won": 5
    },
@@ -1820,25 +1834,12 @@
     "gd": 3,
     "gf": 17,
     "lost": 3,
-    "move": 1,
+    "move": -2,
     "played": 13,
     "points": 18,
-    "position": 10,
+    "position": 11,
     "team": "Hull City",
     "won": 4
-   },
-   {
-    "draw": 3,
-    "ga": 11,
-    "gd": 3,
-    "gf": 14,
-    "lost": 4,
-    "move": -1,
-    "played": 12,
-    "points": 18,
-    "position": 11,
-    "team": "Tottenham",
-    "won": 5
    },
    {
     "draw": 6,
@@ -1846,7 +1847,7 @@
     "gd": -2,
     "gf": 18,
     "lost": 3,
-    "move": 0,
+    "move": 1,
     "played": 13,
     "points": 18,
     "position": 12,
@@ -1859,7 +1860,7 @@
     "gd": -3,
     "gf": 14,
     "lost": 4,
-    "move": -4,
+    "move": -3,
     "played": 13,
     "points": 17,
     "position": 13,
@@ -1872,7 +1873,7 @@
     "gd": -9,
     "gf": 15,
     "lost": 8,
-    "move": 0,
+    "move": 2,
     "played": 13,
     "points": 15,
     "position": 14,
@@ -1885,7 +1886,7 @@
     "gd": -5,
     "gf": 13,
     "lost": 6,
-    "move": 2,
+    "move": -1,
     "played": 13,
     "points": 13,
     "position": 15,
@@ -1893,30 +1894,30 @@
     "won": 3
    },
    {
+    "draw": 6,
+    "ga": 16,
+    "gd": -3,
+    "gf": 13,
+    "lost": 5,
+    "move": 1,
+    "played": 13,
+    "points": 12,
+    "position": 16,
+    "team": "Fulham",
+    "won": 2
+   },
+   {
     "draw": 3,
     "ga": 26,
     "gd": -9,
     "gf": 17,
     "lost": 7,
-    "move": 0,
+    "move": -2,
     "played": 13,
     "points": 12,
-    "position": 16,
+    "position": 17,
     "team": "Ipswich Town",
     "won": 3
-   },
-   {
-    "draw": 5,
-    "ga": 15,
-    "gd": -3,
-    "gf": 12,
-    "lost": 5,
-    "move": -2,
-    "played": 12,
-    "points": 11,
-    "position": 17,
-    "team": "Fulham",
-    "won": 2
    },
    {
     "draw": 3,

@@ -84,8 +84,30 @@
  },
  "football": {
   "BSA": {
-   "matchday": 37,
+   "matchday": 38,
    "table_cur": {
+    "Bahia": 5,
+    "Botafogo": 17,
+    "Bragantino": 8,
+    "Chapecoense": 20,
+    "Clube do Remo": 19,
+    "Corinthians": 12,
+    "Coritiba": 13,
+    "Cruzeiro": 3,
+    "Flamengo": 1,
+    "Fluminense": 4,
+    "Grêmio": 16,
+    "Internacional": 18,
+    "Mineiro": 10,
+    "Mirassol": 15,
+    "Palmeiras": 2,
+    "Paranaense": 6,
+    "Santos": 7,
+    "São Paulo": 11,
+    "Vasco da Gama": 9,
+    "Vitória": 14
+   },
+   "table_prev": {
     "Bahia": 6,
     "Botafogo": 16,
     "Bragantino": 9,
@@ -106,28 +128,6 @@
     "São Paulo": 11,
     "Vasco da Gama": 10,
     "Vitória": 13
-   },
-   "table_prev": {
-    "Bahia": 6,
-    "Botafogo": 12,
-    "Bragantino": 9,
-    "Chapecoense": 20,
-    "Clube do Remo": 19,
-    "Corinthians": 16,
-    "Coritiba": 13,
-    "Cruzeiro": 3,
-    "Flamengo": 1,
-    "Fluminense": 4,
-    "Grêmio": 18,
-    "Internacional": 17,
-    "Mineiro": 7,
-    "Mirassol": 15,
-    "Palmeiras": 2,
-    "Paranaense": 5,
-    "Santos": 8,
-    "São Paulo": 11,
-    "Vasco da Gama": 10,
-    "Vitória": 14
    }
   },
   "CL": {
@@ -257,8 +257,30 @@
    }
   },
   "PL": {
-   "matchday": 12,
+   "matchday": 13,
    "table_cur": {
+    "Arsenal": 1,
+    "Aston Villa": 12,
+    "Bournemouth": 5,
+    "Brentford": 6,
+    "Brighton Hove": 4,
+    "Chelsea": 9,
+    "Coventry City": 14,
+    "Crystal Palace": 20,
+    "Everton": 13,
+    "Fulham": 16,
+    "Hull City": 11,
+    "Ipswich Town": 17,
+    "Leeds United": 7,
+    "Liverpool": 3,
+    "Man City": 2,
+    "Man United": 19,
+    "Newcastle": 10,
+    "Nottingham": 15,
+    "Sunderland": 18,
+    "Tottenham": 8
+   },
+   "table_prev": {
     "Arsenal": 1,
     "Aston Villa": 13,
     "Bournemouth": 5,
@@ -279,28 +301,6 @@
     "Nottingham": 14,
     "Sunderland": 18,
     "Tottenham": 8
-   },
-   "table_prev": {
-    "Arsenal": 1,
-    "Aston Villa": 12,
-    "Bournemouth": 5,
-    "Brentford": 6,
-    "Brighton Hove": 2,
-    "Chelsea": 8,
-    "Coventry City": 14,
-    "Crystal Palace": 20,
-    "Everton": 9,
-    "Fulham": 15,
-    "Hull City": 11,
-    "Ipswich Town": 16,
-    "Leeds United": 7,
-    "Liverpool": 4,
-    "Man City": 3,
-    "Man United": 19,
-    "Newcastle": 13,
-    "Nottingham": 17,
-    "Sunderland": 18,
-    "Tottenham": 10
    }
   }
  }
