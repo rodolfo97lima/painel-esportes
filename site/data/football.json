@@ -1617,6 +1617,62 @@
   "next_round": [
    {
     "ag": null,
+    "away": "Liverpool",
+    "date": "2026-12-05T12:30:00Z",
+    "hg": null,
+    "home": "Chelsea",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Coventry City",
+    "date": "2026-12-05T15:00:00Z",
+    "hg": null,
+    "home": "Man United",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Ipswich Town",
+    "date": "2026-12-05T15:00:00Z",
+    "hg": null,
+    "home": "Leeds United",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Hull City",
+    "date": "2026-12-05T15:00:00Z",
+    "hg": null,
+    "home": "Bournemouth",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Crystal Palace",
+    "date": "2026-12-05T15:00:00Z",
+    "hg": null,
+    "home": "Aston Villa",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Brighton Hove",
+    "date": "2026-12-05T17:30:00Z",
+    "hg": null,
+    "home": "Nottingham",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Man City",
+    "date": "2026-12-05T20:00:00Z",
+    "hg": null,
+    "home": "Brentford",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
     "away": "Sunderland",
     "date": "2026-12-06T14:00:00Z",
     "hg": null,
@@ -1640,7 +1696,7 @@
     "status": "TIMED"
    }
   ],
-  "settled": false,
+  "settled": true,
   "table": [
    {
     "draw": 3,
