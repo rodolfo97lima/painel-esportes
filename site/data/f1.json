@@ -3,7 +3,7 @@
   {
    "move": 0,
    "name": "Mercedes",
-   "points": 734,
+   "points": 736,
    "position": 1,
    "wins": 13
   },
@@ -15,18 +15,18 @@
    "wins": 2
   },
   {
-   "move": 1,
-   "name": "McLaren",
-   "points": 486,
-   "position": 3,
-   "wins": 3
-  },
-  {
-   "move": -1,
+   "move": 0,
    "name": "Red Bull",
    "points": 485,
-   "position": 4,
+   "position": 3,
    "wins": 5
+  },
+  {
+   "move": 0,
+   "name": "McLaren",
+   "points": 484,
+   "position": 4,
+   "wins": 3
   },
   {
    "move": 0,
@@ -101,7 +101,7 @@
    "code": "RUS",
    "move": 0,
    "name": "George Russell",
-   "points": 292,
+   "points": 294,
    "position": 3,
    "team": "Mercedes",
    "wins": 3
@@ -110,7 +110,7 @@
    "code": "NOR",
    "move": 1,
    "name": "Lando Norris",
-   "points": 286,
+   "points": 284,
    "position": 4,
    "team": "McLaren",
    "wins": 3
@@ -345,26 +345,26 @@
     "time": "+2.315"
    },
    {
-    "code": "NOR",
-    "fastest": false,
-    "grid": 7,
-    "name": "Lando Norris",
-    "points": 12,
-    "position": 4,
-    "status": "Finished",
-    "team": "McLaren",
-    "time": "+8.790"
-   },
-   {
     "code": "RUS",
     "fastest": false,
     "grid": 3,
     "name": "George Russell",
-    "points": 10,
-    "position": 5,
+    "points": 12,
+    "position": 4,
     "status": "Finished",
     "team": "Mercedes",
     "time": "+9.533"
+   },
+   {
+    "code": "NOR",
+    "fastest": false,
+    "grid": 7,
+    "name": "Lando Norris",
+    "points": 10,
+    "position": 5,
+    "status": "Finished",
+    "team": "McLaren",
+    "time": "+13.790"
    },
    {
     "code": "HAM",
