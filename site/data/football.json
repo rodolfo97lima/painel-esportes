@@ -1151,104 +1151,96 @@
   "highlights": {
    "goleadas": [
     {
-     "loser": "Deportivo",
-     "score": "5-1",
-     "winner": "Barça"
+     "loser": "Málaga",
+     "score": "6-1",
+     "winner": "Sevilla FC"
     }
    ],
-   "zebras": [
-    {
-     "loser": "Real Betis",
-     "loser_pos": 4,
-     "score": "1-0",
-     "winner": "Rayo Vallecano",
-     "winner_pos": 13
-    }
-   ]
+   "zebras": []
   },
   "last_round": [
    {
-    "ag": 3,
-    "away": "Santander",
-    "date": "2026-11-27T20:00:00Z",
+    "ag": 2,
+    "away": "Espanyol",
+    "date": "2026-12-04T20:00:00Z",
+    "hg": 2,
+    "home": "Alavés",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 2,
+    "away": "Deportivo",
+    "date": "2026-12-05T13:00:00Z",
     "hg": 1,
-    "home": "Levante",
+    "home": "Santander",
     "status": "FINISHED"
    },
    {
     "ag": 1,
-    "away": "Rayo Vallecano",
-    "date": "2026-11-28T13:00:00Z",
-    "hg": 0,
-    "home": "Real Betis",
+    "away": "Levante",
+    "date": "2026-12-05T15:15:00Z",
+    "hg": 2,
+    "home": "Rayo Vallecano",
     "status": "FINISHED"
    },
    {
-    "ag": 4,
-    "away": "Athletic",
-    "date": "2026-11-28T15:15:00Z",
+    "ag": 1,
+    "away": "Real Sociedad",
+    "date": "2026-12-05T17:30:00Z",
     "hg": 3,
-    "home": "Málaga",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 3,
-    "away": "Atleti",
-    "date": "2026-11-28T17:30:00Z",
-    "hg": 2,
-    "home": "Elche",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Alavés",
-    "date": "2026-11-28T20:00:00Z",
-    "hg": 1,
-    "home": "Real Madrid",
+    "home": "Villarreal",
     "status": "FINISHED"
    },
    {
     "ag": 1,
-    "away": "Osasuna",
-    "date": "2026-11-29T13:00:00Z",
-    "hg": 1,
-    "home": "Valencia",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 5,
-    "away": "Barça",
-    "date": "2026-11-29T15:15:00Z",
-    "hg": 1,
-    "home": "Deportivo",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Villarreal",
-    "date": "2026-11-29T17:30:00Z",
-    "hg": 1,
-    "home": "Celta",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 4,
-    "away": "Sevilla FC",
-    "date": "2026-11-29T20:00:00Z",
-    "hg": 2,
-    "home": "Real Sociedad",
+    "away": "Celta",
+    "date": "2026-12-05T20:00:00Z",
+    "hg": 4,
+    "home": "Barça",
     "status": "FINISHED"
    },
    {
     "ag": 0,
-    "away": "Getafe",
-    "date": "2026-11-30T20:00:00Z",
+    "away": "Elche",
+    "date": "2026-12-06T13:00:00Z",
+    "hg": 2,
+    "home": "Osasuna",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 1,
+    "away": "Real Madrid",
+    "date": "2026-12-06T15:15:00Z",
+    "hg": 1,
+    "home": "Athletic",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 3,
+    "away": "Valencia",
+    "date": "2026-12-06T17:30:00Z",
     "hg": 0,
-    "home": "Espanyol",
+    "home": "Getafe",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 6,
+    "away": "Real Betis",
+    "date": "2026-12-06T20:00:00Z",
+    "hg": 5,
+    "home": "Atleti",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 1,
+    "away": "Málaga",
+    "date": "2026-12-07T20:00:00Z",
+    "hg": 6,
+    "home": "Sevilla FC",
     "status": "FINISHED"
    }
   ],
-  "matchday": 14,
+  "matchday": 15,
   "name": "La Liga",
   "next_round": [
    {
@@ -1316,16 +1308,16 @@
    },
    {
     "draw": 4,
-    "ga": 22,
-    "gd": 0,
-    "gf": 22,
+    "ga": 23,
+    "gd": 5,
+    "gf": 28,
     "lost": 4,
     "move": 1,
-    "played": 14,
-    "points": 22,
+    "played": 15,
+    "points": 25,
     "position": 5,
     "team": "Sevilla FC",
-    "won": 6
+    "won": 7
    },
    {
     "draw": 1,
@@ -1511,12 +1503,12 @@
    },
    {
     "draw": 5,
-    "ga": 28,
-    "gd": -16,
-    "gf": 12,
-    "lost": 9,
+    "ga": 34,
+    "gd": -21,
+    "gf": 13,
+    "lost": 10,
     "move": 0,
-    "played": 14,
+    "played": 15,
     "points": 5,
     "position": 20,
     "team": "Málaga",
