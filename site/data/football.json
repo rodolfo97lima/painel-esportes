@@ -365,217 +365,164 @@
   "highlights": {
    "goleadas": [
     {
-     "loser": "PSV",
-     "score": "5-1",
-     "winner": "Real Madrid"
+     "loser": "Bodø/Glimt",
+     "score": "4-0",
+     "winner": "RC Lens"
     }
    ],
    "zebras": [
     {
      "loser": "Bayern",
      "loser_pos": 18,
+     "score": "5-3",
+     "winner": "Slavia Praha",
+     "winner_pos": 32
+    },
+    {
+     "loser": "Club Brugge",
+     "loser_pos": 15,
      "score": "2-1",
-     "winner": "Lille",
-     "winner_pos": 26
+     "winner": "Napoli",
+     "winner_pos": 25
     }
    ]
   },
   "last_round": [
    {
-    "ag": 0,
-    "away": "Aston Villa",
-    "date": "2026-11-24T17:45:00Z",
-    "hg": 1,
-    "home": "Galatasaray",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "LASK",
-    "date": "2026-11-24T17:45:00Z",
-    "hg": 1,
-    "home": "Bodø/Glimt",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "PSV",
-    "date": "2026-11-24T20:00:00Z",
-    "hg": 5,
-    "home": "Real Madrid",
+    "ag": 2,
+    "away": "Sabah FK",
+    "date": "2026-12-08T17:45:00Z",
+    "hg": 4,
+    "home": "Villarreal",
     "status": "FINISHED"
    },
    {
     "ag": 2,
-    "away": "Napoli",
-    "date": "2026-11-24T20:00:00Z",
-    "hg": 2,
-    "home": "Man City",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Dortmund",
-    "date": "2026-11-24T20:00:00Z",
-    "hg": 1,
-    "home": "Arsenal",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Porto",
-    "date": "2026-11-24T20:00:00Z",
-    "hg": 0,
-    "home": "Feyenoord",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Real Betis",
-    "date": "2026-11-24T20:00:00Z",
-    "hg": 0,
-    "home": "Sl. Bratislava",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "RC Lens",
-    "date": "2026-11-24T20:00:00Z",
+    "away": "Feyenoord",
+    "date": "2026-12-08T17:45:00Z",
     "hg": 3,
-    "home": "RB Leipzig",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "PAE AEK",
-    "date": "2026-11-24T20:00:00Z",
-    "hg": 1,
-    "home": "Como 1907",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 4,
-    "away": "Barça",
-    "date": "2026-11-25T17:45:00Z",
-    "hg": 1,
-    "home": "Sabah FK",
+    "home": "Viking",
     "status": "FINISHED"
    },
    {
     "ag": 1,
-    "away": "Villarreal",
-    "date": "2026-11-25T17:45:00Z",
+    "away": "Man City",
+    "date": "2026-12-08T20:00:00Z",
+    "hg": 2,
+    "home": "Barça",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 1,
+    "away": "PSG",
+    "date": "2026-12-08T20:00:00Z",
+    "hg": 1,
+    "home": "Aston Villa",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 5,
+    "away": "Slavia Praha",
+    "date": "2026-12-08T20:00:00Z",
+    "hg": 3,
+    "home": "Bayern",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 1,
+    "away": "Club Brugge",
+    "date": "2026-12-08T20:00:00Z",
+    "hg": 2,
+    "home": "Napoli",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 0,
+    "away": "Sporting CP",
+    "date": "2026-12-08T20:00:00Z",
     "hg": 0,
-    "home": "Slavia Praha",
+    "home": "Roma",
     "status": "FINISHED"
    },
    {
-    "ag": 0,
-    "away": "Stuttgart",
-    "date": "2026-11-25T20:00:00Z",
-    "hg": 2,
-    "home": "Inter",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "Viking",
-    "date": "2026-11-25T20:00:00Z",
-    "hg": 2,
-    "home": "Atleti",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Roma",
-    "date": "2026-11-25T20:00:00Z",
-    "hg": 2,
-    "home": "PSG",
+    "ag": 1,
+    "away": "RB Leipzig",
+    "date": "2026-12-08T20:00:00Z",
+    "hg": 1,
+    "home": "Man United",
     "status": "FINISHED"
    },
    {
     "ag": 3,
-    "away": "Liverpool",
-    "date": "2026-11-25T20:00:00Z",
+    "away": "Galatasaray",
+    "date": "2026-12-08T20:00:00Z",
+    "hg": 3,
+    "home": "PAE AEK",
+    "status": "FINISHED"
+   },
+   {
+    "ag": 0,
+    "away": "Como 1907",
+    "date": "2026-12-09T17:45:00Z",
     "hg": 0,
-    "home": "Club Brugge",
+    "home": "Real Betis",
     "status": "FINISHED"
    },
    {
-    "ag": 1,
-    "away": "Bayern",
-    "date": "2026-11-25T20:00:00Z",
-    "hg": 2,
-    "home": "Lille",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Man United",
-    "date": "2026-11-25T20:00:00Z",
-    "hg": 2,
-    "home": "Sporting CP",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Fenerbahçe",
-    "date": "2026-11-25T20:00:00Z",
+    "ag": 3,
+    "away": "Shaktar",
+    "date": "2026-12-09T17:45:00Z",
     "hg": 0,
-    "home": "Shaktar",
+    "home": "Sl. Bratislava",
     "status": "FINISHED"
-   }
-  ],
-  "matchday": 5,
-  "name": "Champions League",
-  "next_round": [
+   },
    {
     "ag": 4,
     "away": "Real Madrid",
     "date": "2026-12-09T20:00:00Z",
     "hg": 2,
     "home": "Arsenal",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    },
    {
     "ag": 1,
     "away": "Inter",
     "date": "2026-12-09T20:00:00Z",
-    "hg": 0,
+    "hg": 2,
     "home": "Dortmund",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    },
    {
     "ag": 1,
     "away": "Atleti",
     "date": "2026-12-09T20:00:00Z",
-    "hg": 0,
+    "hg": 1,
     "home": "PSV",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    },
    {
-    "ag": 0,
+    "ag": 2,
     "away": "Porto",
     "date": "2026-12-09T20:00:00Z",
-    "hg": 0,
+    "hg": 1,
     "home": "Liverpool",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    },
    {
     "ag": 0,
     "away": "Bodø/Glimt",
     "date": "2026-12-09T20:00:00Z",
-    "hg": 2,
+    "hg": 4,
     "home": "RC Lens",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    },
    {
-    "ag": 1,
+    "ag": 2,
     "away": "Fenerbahçe",
     "date": "2026-12-09T20:00:00Z",
-    "hg": 0,
+    "hg": 2,
     "home": "LASK",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    },
    {
     "ag": 1,
@@ -583,10 +530,158 @@
     "date": "2026-12-09T20:00:00Z",
     "hg": 0,
     "home": "Stuttgart",
-    "status": "IN_PLAY"
+    "status": "FINISHED"
    }
   ],
-  "settled": false,
+  "matchday": 6,
+  "name": "Champions League",
+  "next_round": [
+   {
+    "ag": null,
+    "away": "Atleti",
+    "date": "2027-01-19T17:45:00Z",
+    "hg": null,
+    "home": "Bodø/Glimt",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Feyenoord",
+    "date": "2027-01-19T17:45:00Z",
+    "hg": null,
+    "home": "Galatasaray",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "LASK",
+    "date": "2027-01-19T20:00:00Z",
+    "hg": null,
+    "home": "Real Madrid",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Liverpool",
+    "date": "2027-01-19T20:00:00Z",
+    "hg": null,
+    "home": "Inter",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Club Brugge",
+    "date": "2027-01-19T20:00:00Z",
+    "hg": null,
+    "home": "Stuttgart",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Dortmund",
+    "date": "2027-01-19T20:00:00Z",
+    "hg": null,
+    "home": "Aston Villa",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Roma",
+    "date": "2027-01-19T20:00:00Z",
+    "hg": null,
+    "home": "PAE AEK",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Slavia Praha",
+    "date": "2027-01-19T20:00:00Z",
+    "hg": null,
+    "home": "Porto",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Sl. Bratislava",
+    "date": "2027-01-19T20:00:00Z",
+    "hg": null,
+    "home": "Lille",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Villarreal",
+    "date": "2027-01-20T17:45:00Z",
+    "hg": null,
+    "home": "Fenerbahçe",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Napoli",
+    "date": "2027-01-20T17:45:00Z",
+    "hg": null,
+    "home": "Sabah FK",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Man City",
+    "date": "2027-01-20T20:00:00Z",
+    "hg": null,
+    "home": "RC Lens",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Barça",
+    "date": "2027-01-20T20:00:00Z",
+    "hg": null,
+    "home": "Sporting CP",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "PSG",
+    "date": "2027-01-20T20:00:00Z",
+    "hg": null,
+    "home": "Como 1907",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Arsenal",
+    "date": "2027-01-20T20:00:00Z",
+    "hg": null,
+    "home": "Real Betis",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Bayern",
+    "date": "2027-01-20T20:00:00Z",
+    "hg": null,
+    "home": "Man United",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "PSV",
+    "date": "2027-01-20T20:00:00Z",
+    "hg": null,
+    "home": "Viking",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Shaktar",
+    "date": "2027-01-20T20:00:00Z",
+    "hg": null,
+    "home": "RB Leipzig",
+    "status": "TIMED"
+   }
+  ],
+  "settled": true,
   "table": [
    {
     "draw": 0,
@@ -594,7 +689,7 @@
     "gd": 12,
     "gf": 22,
     "lost": 0,
-    "move": 1,
+    "move": 0,
     "played": 6,
     "points": 18,
     "position": 1,
@@ -607,7 +702,7 @@
     "gd": 12,
     "gf": 20,
     "lost": 1,
-    "move": 3,
+    "move": 2,
     "played": 6,
     "points": 15,
     "position": 2,
@@ -620,7 +715,7 @@
     "gd": 15,
     "gf": 23,
     "lost": 0,
-    "move": -2,
+    "move": -1,
     "played": 6,
     "points": 14,
     "position": 3,
@@ -633,7 +728,7 @@
     "gd": 14,
     "gf": 20,
     "lost": 1,
-    "move": 0,
+    "move": -1,
     "played": 6,
     "points": 13,
     "position": 4,
@@ -642,41 +737,41 @@
    },
    {
     "draw": 1,
-    "ga": 10,
-    "gd": 7,
-    "gf": 17,
-    "lost": 1,
-    "move": 3,
-    "played": 6,
-    "points": 13,
-    "position": 5,
-    "team": "Liverpool",
-    "won": 4
-   },
-   {
-    "draw": 1,
     "ga": 6,
     "gd": 4,
     "gf": 10,
     "lost": 1,
-    "move": 5,
+    "move": 1,
     "played": 6,
     "points": 13,
-    "position": 6,
+    "position": 5,
     "team": "Real Betis",
     "won": 4
    },
    {
+    "draw": 1,
+    "ga": 7,
+    "gd": 3,
+    "gf": 10,
+    "lost": 1,
+    "move": 4,
+    "played": 6,
+    "points": 13,
+    "position": 6,
+    "team": "Dortmund",
+    "won": 4
+   },
+   {
     "draw": 0,
-    "ga": 6,
-    "gd": 5,
-    "gf": 11,
+    "ga": 12,
+    "gd": 6,
+    "gf": 18,
     "lost": 2,
-    "move": 8,
+    "move": -2,
     "played": 6,
     "points": 12,
     "position": 7,
-    "team": "Inter",
+    "team": "Liverpool",
     "won": 4
    },
    {
@@ -685,7 +780,7 @@
     "gd": 4,
     "gf": 10,
     "lost": 1,
-    "move": 2,
+    "move": 1,
     "played": 6,
     "points": 11,
     "position": 8,
@@ -698,24 +793,11 @@
     "gd": 3,
     "gf": 11,
     "lost": 1,
-    "move": -6,
+    "move": -2,
     "played": 6,
     "points": 11,
     "position": 9,
     "team": "Arsenal",
-    "won": 3
-   },
-   {
-    "draw": 2,
-    "ga": 11,
-    "gd": -3,
-    "gf": 8,
-    "lost": 1,
-    "move": 9,
-    "played": 6,
-    "points": 11,
-    "position": 10,
-    "team": "Fenerbahçe",
     "won": 3
    },
    {
@@ -724,10 +806,10 @@
     "gd": 5,
     "gf": 13,
     "lost": 2,
-    "move": -5,
+    "move": 1,
     "played": 6,
     "points": 10,
-    "position": 11,
+    "position": 10,
     "team": "Aston Villa",
     "won": 3
    },
@@ -737,37 +819,11 @@
     "gd": 4,
     "gf": 15,
     "lost": 2,
-    "move": -5,
+    "move": -3,
     "played": 6,
     "points": 10,
-    "position": 12,
+    "position": 11,
     "team": "Man City",
-    "won": 3
-   },
-   {
-    "draw": 1,
-    "ga": 5,
-    "gd": 2,
-    "gf": 7,
-    "lost": 2,
-    "move": 10,
-    "played": 6,
-    "points": 10,
-    "position": 13,
-    "team": "Atleti",
-    "won": 3
-   },
-   {
-    "draw": 1,
-    "ga": 7,
-    "gd": 1,
-    "gf": 8,
-    "lost": 2,
-    "move": -2,
-    "played": 6,
-    "points": 10,
-    "position": 14,
-    "team": "Dortmund",
     "won": 3
    },
    {
@@ -776,11 +832,37 @@
     "gd": 0,
     "gf": 12,
     "lost": 2,
-    "move": 3,
+    "move": 2,
     "played": 6,
     "points": 10,
-    "position": 15,
+    "position": 12,
     "team": "Galatasaray",
+    "won": 3
+   },
+   {
+    "draw": 0,
+    "ga": 8,
+    "gd": 3,
+    "gf": 11,
+    "lost": 3,
+    "move": -1,
+    "played": 6,
+    "points": 9,
+    "position": 13,
+    "team": "Inter",
+    "won": 3
+   },
+   {
+    "draw": 0,
+    "ga": 8,
+    "gd": 1,
+    "gf": 9,
+    "lost": 3,
+    "move": 8,
+    "played": 6,
+    "points": 9,
+    "position": 14,
+    "team": "Porto",
     "won": 3
    },
    {
@@ -789,10 +871,10 @@
     "gd": 0,
     "gf": 12,
     "lost": 3,
-    "move": -7,
+    "move": -2,
     "played": 6,
     "points": 9,
-    "position": 16,
+    "position": 15,
     "team": "Club Brugge",
     "won": 3
    },
@@ -802,12 +884,25 @@
     "gd": -3,
     "gf": 13,
     "lost": 3,
-    "move": 11,
+    "move": 8,
+    "played": 6,
+    "points": 9,
+    "position": 16,
+    "team": "Villarreal",
+    "won": 3
+   },
+   {
+    "draw": 3,
+    "ga": 13,
+    "gd": -4,
+    "gf": 9,
+    "lost": 1,
+    "move": -1,
     "played": 6,
     "points": 9,
     "position": 17,
-    "team": "Villarreal",
-    "won": 3
+    "team": "Fenerbahçe",
+    "won": 2
    },
    {
     "draw": 2,
@@ -815,7 +910,7 @@
     "gd": 4,
     "gf": 16,
     "lost": 2,
-    "move": -5,
+    "move": -3,
     "played": 6,
     "points": 8,
     "position": 18,
@@ -824,14 +919,27 @@
    },
    {
     "draw": 2,
+    "ga": 6,
+    "gd": 1,
+    "gf": 7,
+    "lost": 2,
+    "move": -1,
+    "played": 6,
+    "points": 8,
+    "position": 19,
+    "team": "Atleti",
+    "won": 2
+   },
+   {
+    "draw": 2,
     "ga": 11,
     "gd": 0,
     "gf": 11,
     "lost": 2,
-    "move": -2,
+    "move": -1,
     "played": 6,
     "points": 8,
-    "position": 19,
+    "position": 20,
     "team": "Man United",
     "won": 2
    },
@@ -841,24 +949,24 @@
     "gd": 2,
     "gf": 7,
     "lost": 3,
-    "move": 1,
+    "move": 5,
     "played": 6,
     "points": 7,
-    "position": 20,
+    "position": 21,
     "team": "Shaktar",
     "won": 2
    },
    {
     "draw": 1,
-    "ga": 7,
+    "ga": 12,
     "gd": 0,
-    "gf": 7,
+    "gf": 12,
     "lost": 3,
-    "move": 5,
+    "move": -1,
     "played": 6,
     "points": 7,
-    "position": 21,
-    "team": "Porto",
+    "position": 22,
+    "team": "LASK",
     "won": 2
    },
    {
@@ -867,10 +975,10 @@
     "gd": 0,
     "gf": 7,
     "lost": 3,
-    "move": -7,
+    "move": -6,
     "played": 6,
     "points": 7,
-    "position": 21,
+    "position": 23,
     "team": "Stuttgart",
     "won": 2
    },
@@ -880,10 +988,10 @@
     "gd": -2,
     "gf": 12,
     "lost": 3,
-    "move": -1,
+    "move": 3,
     "played": 6,
     "points": 7,
-    "position": 23,
+    "position": 24,
     "team": "Viking",
     "won": 2
    },
@@ -896,7 +1004,7 @@
     "move": 3,
     "played": 6,
     "points": 7,
-    "position": 24,
+    "position": 25,
     "team": "Napoli",
     "won": 2
    },
@@ -906,10 +1014,10 @@
     "gd": -4,
     "gf": 9,
     "lost": 3,
-    "move": 4,
+    "move": -3,
     "played": 6,
     "points": 7,
-    "position": 25,
+    "position": 26,
     "team": "RB Leipzig",
     "won": 2
    },
@@ -919,23 +1027,23 @@
     "gd": -4,
     "gf": 7,
     "lost": 3,
-    "move": 9,
+    "move": 2,
     "played": 6,
     "points": 7,
-    "position": 26,
+    "position": 27,
     "team": "Lille",
     "won": 2
    },
    {
     "draw": 1,
-    "ga": 11,
-    "gd": -6,
+    "ga": 13,
+    "gd": -8,
     "gf": 5,
     "lost": 3,
-    "move": -2,
+    "move": -8,
     "played": 6,
     "points": 7,
-    "position": 27,
+    "position": 28,
     "team": "Bodø/Glimt",
     "won": 2
    },
@@ -945,38 +1053,38 @@
     "gd": 2,
     "gf": 12,
     "lost": 2,
-    "move": -8,
+    "move": -4,
     "played": 6,
     "points": 6,
-    "position": 28,
+    "position": 29,
     "team": "Roma",
     "won": 1
    },
    {
     "draw": 0,
-    "ga": 11,
-    "gd": -1,
-    "gf": 10,
-    "lost": 4,
-    "move": -13,
-    "played": 6,
-    "points": 6,
-    "position": 29,
-    "team": "LASK",
-    "won": 2
-   },
-   {
-    "draw": 0,
     "ga": 19,
-    "gd": -12,
-    "gf": 7,
+    "gd": -10,
+    "gf": 9,
     "lost": 4,
-    "move": 3,
+    "move": 4,
     "played": 6,
     "points": 6,
     "position": 30,
     "team": "RC Lens",
     "won": 2
+   },
+   {
+    "draw": 2,
+    "ga": 10,
+    "gd": -5,
+    "gf": 5,
+    "lost": 3,
+    "move": -1,
+    "played": 6,
+    "points": 5,
+    "position": 31,
+    "team": "PSV",
+    "won": 1
    },
    {
     "draw": 1,
@@ -987,21 +1095,8 @@
     "move": 3,
     "played": 6,
     "points": 4,
-    "position": 31,
-    "team": "Slavia Praha",
-    "won": 1
-   },
-   {
-    "draw": 1,
-    "ga": 10,
-    "gd": -6,
-    "gf": 4,
-    "lost": 4,
-    "move": -8,
-    "played": 6,
-    "points": 4,
     "position": 32,
-    "team": "PSV",
+    "team": "Slavia Praha",
     "won": 1
    },
    {
@@ -1010,7 +1105,7 @@
     "gd": -7,
     "gf": 8,
     "lost": 4,
-    "move": -4,
+    "move": -2,
     "played": 6,
     "points": 4,
     "position": 33,
@@ -1036,7 +1131,7 @@
     "gd": -11,
     "gf": 7,
     "lost": 5,
-    "move": -4,
+    "move": -2,
     "played": 6,
     "points": 3,
     "position": 35,
@@ -1156,83 +1251,11 @@
   "name": "La Liga",
   "next_round": [
    {
-    "ag": null,
-    "away": "Sevilla FC",
-    "date": "2026-12-11T20:00:00Z",
-    "hg": null,
-    "home": "Elche",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
-    "away": "Alavés",
-    "date": "2026-12-12T13:00:00Z",
-    "hg": null,
-    "home": "Levante",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
-    "away": "Rayo Vallecano",
-    "date": "2026-12-12T15:15:00Z",
-    "hg": null,
-    "home": "Villarreal",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
-    "away": "Barça",
-    "date": "2026-12-12T17:30:00Z",
-    "hg": null,
-    "home": "Málaga",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
-    "away": "Santander",
-    "date": "2026-12-12T20:00:00Z",
-    "hg": null,
-    "home": "Real Betis",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
-    "away": "Valencia",
-    "date": "2026-12-13T13:00:00Z",
-    "hg": null,
-    "home": "Atleti",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
+    "ag": 0,
     "away": "Athletic",
-    "date": "2026-12-13T15:15:00Z",
-    "hg": null,
-    "home": "Deportivo",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
-    "away": "Getafe",
-    "date": "2026-12-13T17:30:00Z",
-    "hg": null,
-    "home": "Real Sociedad",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
-    "away": "Osasuna",
-    "date": "2026-12-13T20:00:00Z",
-    "hg": null,
-    "home": "Real Madrid",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
-    "away": "Celta",
-    "date": "2026-12-14T20:00:00Z",
-    "hg": null,
-    "home": "Espanyol",
+    "date": "2026-12-09T19:00:00Z",
+    "hg": 0,
+    "home": "Rayo Vallecano",
     "status": "TIMED"
    }
   ],
