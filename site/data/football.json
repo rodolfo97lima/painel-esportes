@@ -1251,11 +1251,83 @@
   "name": "La Liga",
   "next_round": [
    {
-    "ag": 0,
+    "ag": null,
+    "away": "Sevilla FC",
+    "date": "2026-12-11T20:00:00Z",
+    "hg": null,
+    "home": "Elche",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Alavés",
+    "date": "2026-12-12T13:00:00Z",
+    "hg": null,
+    "home": "Levante",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Rayo Vallecano",
+    "date": "2026-12-12T15:15:00Z",
+    "hg": null,
+    "home": "Villarreal",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Barça",
+    "date": "2026-12-12T17:30:00Z",
+    "hg": null,
+    "home": "Málaga",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Santander",
+    "date": "2026-12-12T20:00:00Z",
+    "hg": null,
+    "home": "Real Betis",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Valencia",
+    "date": "2026-12-13T13:00:00Z",
+    "hg": null,
+    "home": "Atleti",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
     "away": "Athletic",
-    "date": "2026-12-09T19:00:00Z",
-    "hg": 0,
-    "home": "Rayo Vallecano",
+    "date": "2026-12-13T15:15:00Z",
+    "hg": null,
+    "home": "Deportivo",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Getafe",
+    "date": "2026-12-13T17:30:00Z",
+    "hg": null,
+    "home": "Real Sociedad",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Osasuna",
+    "date": "2026-12-13T20:00:00Z",
+    "hg": null,
+    "home": "Real Madrid",
+    "status": "TIMED"
+   },
+   {
+    "ag": null,
+    "away": "Celta",
+    "date": "2026-12-14T20:00:00Z",
+    "hg": null,
+    "home": "Espanyol",
     "status": "TIMED"
    }
   ],
