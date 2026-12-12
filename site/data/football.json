@@ -1386,14 +1386,14 @@
     "won": 9
    },
    {
-    "draw": 4,
+    "draw": 5,
     "ga": 23,
     "gd": 5,
     "gf": 28,
     "lost": 4,
     "move": 1,
-    "played": 15,
-    "points": 25,
+    "played": 16,
+    "points": 26,
     "position": 5,
     "team": "Sevilla FC",
     "won": 7
@@ -1568,14 +1568,14 @@
     "won": 2
    },
    {
-    "draw": 5,
+    "draw": 6,
     "ga": 26,
     "gd": -9,
     "gf": 17,
     "lost": 8,
     "move": 0,
-    "played": 15,
-    "points": 11,
+    "played": 16,
+    "points": 12,
     "position": 19,
     "team": "Elche",
     "won": 2
