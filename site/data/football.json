@@ -1418,30 +1418,30 @@
     "won": 5
    },
    {
+    "draw": 6,
+    "ga": 17,
+    "gd": 0,
+    "gf": 17,
+    "lost": 6,
+    "move": -2,
+    "played": 16,
+    "points": 18,
+    "position": 13,
+    "team": "Espanyol",
+    "won": 4
+   },
+   {
     "draw": 3,
     "ga": 30,
     "gd": -12,
     "gf": 18,
     "lost": 8,
-    "move": 3,
+    "move": 2,
     "played": 16,
     "points": 18,
-    "position": 13,
+    "position": 14,
     "team": "Rayo Vallecano",
     "won": 5
-   },
-   {
-    "draw": 5,
-    "ga": 16,
-    "gd": 0,
-    "gf": 16,
-    "lost": 6,
-    "move": -3,
-    "played": 15,
-    "points": 17,
-    "position": 14,
-    "team": "Espanyol",
-    "won": 4
    },
    {
     "draw": 5,
@@ -1457,14 +1457,14 @@
     "won": 4
    },
    {
-    "draw": 7,
-    "ga": 18,
+    "draw": 8,
+    "ga": 19,
     "gd": -5,
-    "gf": 13,
+    "gf": 14,
     "lost": 6,
     "move": -2,
-    "played": 15,
-    "points": 13,
+    "played": 16,
+    "points": 14,
     "position": 16,
     "team": "Celta",
     "won": 2
@@ -1527,15 +1527,7 @@
   "code": "PL",
   "highlights": {
    "goleadas": [],
-   "zebras": [
-    {
-     "loser": "Newcastle",
-     "loser_pos": 9,
-     "score": "1-0",
-     "winner": "Sunderland",
-     "winner_pos": 17
-    }
-   ]
+   "zebras": []
   },
   "last_round": [
    {
@@ -1700,14 +1692,27 @@
    },
    {
     "draw": 6,
+    "ga": 14,
+    "gd": 7,
+    "gf": 21,
+    "lost": 3,
+    "move": 5,
+    "played": 15,
+    "points": 24,
+    "position": 6,
+    "team": "Hull City",
+    "won": 6
+   },
+   {
+    "draw": 6,
     "ga": 12,
     "gd": 7,
     "gf": 19,
     "lost": 3,
-    "move": 1,
+    "move": 0,
     "played": 15,
     "points": 24,
-    "position": 6,
+    "position": 7,
     "team": "Leeds United",
     "won": 6
    },
@@ -1717,10 +1722,10 @@
     "gd": 3,
     "gf": 30,
     "lost": 6,
-    "move": 2,
+    "move": 1,
     "played": 15,
     "points": 23,
-    "position": 7,
+    "position": 8,
     "team": "Chelsea",
     "won": 7
    },
@@ -1730,10 +1735,10 @@
     "gd": 4,
     "gf": 27,
     "lost": 3,
-    "move": 4,
+    "move": 3,
     "played": 15,
     "points": 22,
-    "position": 8,
+    "position": 9,
     "team": "Aston Villa",
     "won": 5
    },
@@ -1743,10 +1748,10 @@
     "gd": 1,
     "gf": 21,
     "lost": 5,
-    "move": 1,
+    "move": 0,
     "played": 15,
     "points": 22,
-    "position": 9,
+    "position": 10,
     "team": "Newcastle",
     "won": 6
    },
@@ -1756,34 +1761,21 @@
     "gd": 0,
     "gf": 21,
     "lost": 5,
-    "move": -5,
+    "move": -6,
     "played": 15,
     "points": 22,
-    "position": 10,
+    "position": 11,
     "team": "Bournemouth",
     "won": 6
    },
    {
-    "draw": 6,
-    "ga": 14,
-    "gd": 5,
-    "gf": 19,
-    "lost": 3,
-    "move": 0,
-    "played": 14,
-    "points": 21,
-    "position": 11,
-    "team": "Hull City",
-    "won": 5
-   },
-   {
     "draw": 5,
-    "ga": 13,
-    "gd": 3,
+    "ga": 15,
+    "gd": 1,
     "gf": 16,
-    "lost": 4,
+    "lost": 5,
     "move": -4,
-    "played": 14,
+    "played": 15,
     "points": 20,
     "position": 12,
     "team": "Tottenham",
