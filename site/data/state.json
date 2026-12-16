@@ -257,8 +257,30 @@
    }
   },
   "PL": {
-   "matchday": 14,
+   "matchday": 15,
    "table_cur": {
+    "Arsenal": 1,
+    "Aston Villa": 9,
+    "Bournemouth": 11,
+    "Brentford": 5,
+    "Brighton Hove": 3,
+    "Chelsea": 8,
+    "Coventry City": 15,
+    "Crystal Palace": 20,
+    "Everton": 13,
+    "Fulham": 16,
+    "Hull City": 6,
+    "Ipswich Town": 18,
+    "Leeds United": 7,
+    "Liverpool": 4,
+    "Man City": 2,
+    "Man United": 19,
+    "Newcastle": 10,
+    "Nottingham": 14,
+    "Sunderland": 17,
+    "Tottenham": 12
+   },
+   "table_prev": {
     "Arsenal": 1,
     "Aston Villa": 11,
     "Bournemouth": 8,
@@ -279,28 +301,6 @@
     "Nottingham": 15,
     "Sunderland": 18,
     "Tottenham": 10
-   },
-   "table_prev": {
-    "Arsenal": 1,
-    "Aston Villa": 12,
-    "Bournemouth": 5,
-    "Brentford": 6,
-    "Brighton Hove": 4,
-    "Chelsea": 9,
-    "Coventry City": 14,
-    "Crystal Palace": 20,
-    "Everton": 13,
-    "Fulham": 16,
-    "Hull City": 11,
-    "Ipswich Town": 17,
-    "Leeds United": 7,
-    "Liverpool": 3,
-    "Man City": 2,
-    "Man United": 19,
-    "Newcastle": 10,
-    "Nottingham": 15,
-    "Sunderland": 18,
-    "Tottenham": 8
    }
   }
  }
