@@ -1256,28 +1256,12 @@
   "name": "La Liga",
   "next_round": [
    {
-    "ag": 2,
-    "away": "Espanyol",
-    "date": "2026-12-19T15:15:00Z",
-    "hg": 0,
-    "home": "Valencia",
-    "status": "IN_PLAY"
-   },
-   {
-    "ag": null,
-    "away": "Villarreal",
-    "date": "2026-12-19T17:30:00Z",
-    "hg": null,
-    "home": "Osasuna",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
+    "ag": 0,
     "away": "Real Sociedad",
     "date": "2026-12-19T20:00:00Z",
-    "hg": null,
+    "hg": 3,
     "home": "Barça",
-    "status": "TIMED"
+    "status": "IN_PLAY"
    },
    {
     "ag": null,
@@ -1333,15 +1317,15 @@
    {
     "draw": 0,
     "ga": 18,
-    "gd": 50,
-    "gf": 68,
+    "gd": 53,
+    "gf": 71,
     "lost": 1,
     "move": 0,
-    "played": 17,
-    "points": 48,
+    "played": 18,
+    "points": 51,
     "position": 1,
     "team": "Barça",
-    "won": 16
+    "won": 17
    },
    {
     "draw": 1,
@@ -1396,15 +1380,28 @@
     "won": 8
    },
    {
-    "draw": 1,
-    "ga": 34,
-    "gd": -6,
-    "gf": 28,
-    "lost": 8,
-    "move": -1,
+    "draw": 3,
+    "ga": 21,
+    "gd": 8,
+    "gf": 29,
+    "lost": 6,
+    "move": 4,
     "played": 17,
-    "points": 25,
+    "points": 27,
     "position": 6,
+    "team": "Villarreal",
+    "won": 8
+   },
+   {
+    "draw": 1,
+    "ga": 37,
+    "gd": -9,
+    "gf": 28,
+    "lost": 9,
+    "move": -2,
+    "played": 18,
+    "points": 25,
+    "position": 7,
     "team": "Real Sociedad",
     "won": 8
    },
@@ -1414,25 +1411,12 @@
     "gd": 9,
     "gf": 26,
     "lost": 4,
-    "move": 1,
-    "played": 16,
-    "points": 24,
-    "position": 7,
-    "team": "Athletic",
-    "won": 6
-   },
-   {
-    "draw": 3,
-    "ga": 20,
-    "gd": 6,
-    "gf": 26,
-    "lost": 6,
-    "move": 2,
+    "move": 0,
     "played": 16,
     "points": 24,
     "position": 8,
-    "team": "Villarreal",
-    "won": 7
+    "team": "Athletic",
+    "won": 6
    },
    {
     "draw": 6,
@@ -1488,12 +1472,12 @@
    },
    {
     "draw": 4,
-    "ga": 29,
-    "gd": -13,
-    "gf": 16,
-    "lost": 7,
+    "ga": 32,
+    "gd": -15,
+    "gf": 17,
+    "lost": 8,
     "move": 0,
-    "played": 16,
+    "played": 17,
     "points": 19,
     "position": 13,
     "team": "Osasuna",
@@ -1691,14 +1675,6 @@
   "next_round": [
    {
     "ag": null,
-    "away": "Tottenham",
-    "date": "2026-12-19T17:30:00Z",
-    "hg": null,
-    "home": "Liverpool",
-    "status": "TIMED"
-   },
-   {
-    "ag": null,
     "away": "Ipswich Town",
     "date": "2026-12-20T14:00:00Z",
     "hg": null,
@@ -1767,15 +1743,28 @@
     "won": 9
    },
    {
+    "draw": 5,
+    "ga": 16,
+    "gd": 7,
+    "gf": 23,
+    "lost": 3,
+    "move": 0,
+    "played": 16,
+    "points": 29,
+    "position": 3,
+    "team": "Liverpool",
+    "won": 8
+   },
+   {
     "draw": 3,
     "ga": 11,
     "gd": 17,
     "gf": 28,
     "lost": 4,
-    "move": 1,
+    "move": 0,
     "played": 15,
     "points": 27,
-    "position": 3,
+    "position": 4,
     "team": "Brighton Hove",
     "won": 8
    },
@@ -1785,24 +1774,11 @@
     "gd": 10,
     "gf": 22,
     "lost": 3,
-    "move": 1,
+    "move": 0,
     "played": 16,
     "points": 27,
-    "position": 4,
-    "team": "Leeds United",
-    "won": 7
-   },
-   {
-    "draw": 5,
-    "ga": 15,
-    "gd": 6,
-    "gf": 21,
-    "lost": 3,
-    "move": -2,
-    "played": 15,
-    "points": 26,
     "position": 5,
-    "team": "Liverpool",
+    "team": "Leeds United",
     "won": 7
    },
    {
@@ -1885,12 +1861,12 @@
    },
    {
     "draw": 5,
-    "ga": 15,
-    "gd": 1,
-    "gf": 16,
-    "lost": 5,
+    "ga": 17,
+    "gd": 0,
+    "gf": 17,
+    "lost": 6,
     "move": -2,
-    "played": 15,
+    "played": 16,
     "points": 20,
     "position": 12,
     "team": "Tottenham",
