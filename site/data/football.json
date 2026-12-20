@@ -1256,14 +1256,6 @@
   "name": "La Liga",
   "next_round": [
    {
-    "ag": 0,
-    "away": "Real Sociedad",
-    "date": "2026-12-19T20:00:00Z",
-    "hg": 3,
-    "home": "Barça",
-    "status": "IN_PLAY"
-   },
-   {
     "ag": null,
     "away": "Málaga",
     "date": "2026-12-20T13:00:00Z",
