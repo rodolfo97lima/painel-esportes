@@ -1256,30 +1256,6 @@
   "name": "La Liga",
   "next_round": [
    {
-    "ag": 0,
-    "away": "Levante",
-    "date": "2026-12-20T17:30:00Z",
-    "hg": 0,
-    "home": "Getafe",
-    "status": "IN_PLAY"
-   },
-   {
-    "ag": 0,
-    "away": "Elche",
-    "date": "2026-12-20T17:30:00Z",
-    "hg": 2,
-    "home": "Alavés",
-    "status": "IN_PLAY"
-   },
-   {
-    "ag": null,
-    "away": "Real Madrid",
-    "date": "2026-12-20T20:00:00Z",
-    "hg": null,
-    "home": "Deportivo",
-    "status": "TIMED"
-   },
-   {
     "ag": null,
     "away": "Real Betis",
     "date": "2026-12-21T20:00:00Z",
@@ -1306,15 +1282,15 @@
    {
     "draw": 1,
     "ga": 14,
-    "gd": 30,
-    "gf": 44,
+    "gd": 33,
+    "gf": 47,
     "lost": 3,
     "move": 0,
-    "played": 17,
-    "points": 40,
+    "played": 18,
+    "points": 43,
     "position": 2,
     "team": "Real Madrid",
-    "won": 13
+    "won": 14
    },
    {
     "draw": 2,
@@ -1448,12 +1424,12 @@
    },
    {
     "draw": 7,
-    "ga": 24,
-    "gd": -4,
+    "ga": 27,
+    "gd": -7,
     "gf": 20,
-    "lost": 5,
+    "lost": 6,
     "move": -1,
-    "played": 16,
+    "played": 17,
     "points": 19,
     "position": 13,
     "team": "Deportivo",
@@ -1486,43 +1462,43 @@
     "won": 4
    },
    {
+    "draw": 4,
+    "ga": 26,
+    "gd": -17,
+    "gf": 9,
+    "lost": 9,
+    "move": 2,
+    "played": 17,
+    "points": 16,
+    "position": 16,
+    "team": "Getafe",
+    "won": 4
+   },
+   {
     "draw": 8,
     "ga": 21,
     "gd": -7,
     "gf": 14,
     "lost": 7,
-    "move": -2,
+    "move": -3,
     "played": 17,
     "points": 14,
-    "position": 16,
+    "position": 17,
     "team": "Celta",
     "won": 2
    },
    {
-    "draw": 8,
-    "ga": 30,
-    "gd": -8,
+    "draw": 7,
+    "ga": 31,
+    "gd": -9,
     "gf": 22,
-    "lost": 7,
-    "move": -2,
+    "lost": 8,
+    "move": -3,
     "played": 17,
-    "points": 14,
-    "position": 17,
+    "points": 13,
+    "position": 18,
     "team": "Levante",
     "won": 2
-   },
-   {
-    "draw": 5,
-    "ga": 26,
-    "gd": -18,
-    "gf": 8,
-    "lost": 9,
-    "move": 0,
-    "played": 17,
-    "points": 14,
-    "position": 18,
-    "team": "Getafe",
-    "won": 3
    },
    {
     "draw": 6,
