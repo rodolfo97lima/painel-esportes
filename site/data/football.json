@@ -1693,20 +1693,12 @@
   "name": "Premier League",
   "next_round": [
    {
-    "ag": 0,
-    "away": "Liverpool",
-    "date": "2026-12-26T17:30:00Z",
-    "hg": 0,
-    "home": "Hull City",
-    "status": "IN_PLAY"
-   },
-   {
-    "ag": null,
+    "ag": 2,
     "away": "Man City",
     "date": "2026-12-26T20:00:00Z",
-    "hg": null,
+    "hg": 1,
     "home": "Newcastle",
-    "status": "TIMED"
+    "status": "IN_PLAY"
    },
    {
     "ag": null,
@@ -1749,36 +1741,36 @@
     "won": 11
    },
    {
+    "draw": 4,
+    "ga": 22,
+    "gd": 12,
+    "gf": 34,
+    "lost": 3,
+    "move": 0,
+    "played": 17,
+    "points": 34,
+    "position": 2,
+    "team": "Man City",
+    "won": 10
+   },
+   {
     "draw": 3,
     "ga": 11,
     "gd": 25,
     "gf": 36,
     "lost": 4,
-    "move": 1,
+    "move": 0,
     "played": 17,
     "points": 33,
-    "position": 2,
+    "position": 3,
     "team": "Brighton Hove",
     "won": 10
    },
    {
-    "draw": 4,
-    "ga": 21,
-    "gd": 11,
-    "gf": 32,
-    "lost": 3,
-    "move": -1,
-    "played": 16,
-    "points": 31,
-    "position": 3,
-    "team": "Man City",
-    "won": 9
-   },
-   {
     "draw": 6,
-    "ga": 16,
+    "ga": 17,
     "gd": 7,
-    "gf": 23,
+    "gf": 24,
     "lost": 3,
     "move": 0,
     "played": 17,
@@ -1828,9 +1820,9 @@
    },
    {
     "draw": 7,
-    "ga": 16,
+    "ga": 17,
     "gd": 6,
-    "gf": 22,
+    "gf": 23,
     "lost": 4,
     "move": -2,
     "played": 17,
@@ -1841,12 +1833,12 @@
    },
    {
     "draw": 4,
-    "ga": 21,
-    "gd": 4,
-    "gf": 25,
-    "lost": 5,
+    "ga": 23,
+    "gd": 3,
+    "gf": 26,
+    "lost": 6,
     "move": 1,
-    "played": 16,
+    "played": 17,
     "points": 25,
     "position": 9,
     "team": "Newcastle",
