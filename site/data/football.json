@@ -1693,14 +1693,6 @@
   "name": "Premier League",
   "next_round": [
    {
-    "ag": 2,
-    "away": "Man City",
-    "date": "2026-12-26T20:00:00Z",
-    "hg": 1,
-    "home": "Newcastle",
-    "status": "IN_PLAY"
-   },
-   {
     "ag": null,
     "away": "Chelsea",
     "date": "2026-12-27T14:00:00Z",
