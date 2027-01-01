@@ -2,101 +2,14 @@
  "BSA": {
   "code": "BSA",
   "highlights": {
-   "goleadas": [
-    {
-     "loser": "Botafogo",
-     "score": "4-0",
-     "winner": "Santos"
-    }
-   ],
+   "goleadas": [],
    "zebras": []
   },
-  "last_round": [
-   {
-    "ag": 1,
-    "away": "São Paulo",
-    "date": "2026-12-03T00:30:00Z",
-    "hg": 1,
-    "home": "Paranaense",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Mineiro",
-    "date": "2026-12-03T00:30:00Z",
-    "hg": 2,
-    "home": "Bahia",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Fluminense",
-    "date": "2026-12-03T00:30:00Z",
-    "hg": 2,
-    "home": "Bragantino",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 2,
-    "away": "Internacional",
-    "date": "2026-12-03T00:30:00Z",
-    "hg": 3,
-    "home": "Cruzeiro",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "Chapecoense",
-    "date": "2026-12-03T00:30:00Z",
-    "hg": 0,
-    "home": "Flamengo",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "Mirassol",
-    "date": "2026-12-03T00:30:00Z",
-    "hg": 1,
-    "home": "Grêmio",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 1,
-    "away": "Coritiba",
-    "date": "2026-12-03T00:30:00Z",
-    "hg": 1,
-    "home": "Palmeiras",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 3,
-    "away": "Corinthians",
-    "date": "2026-12-03T00:30:00Z",
-    "hg": 0,
-    "home": "Clube do Remo",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "Botafogo",
-    "date": "2026-12-03T00:30:00Z",
-    "hg": 4,
-    "home": "Santos",
-    "status": "FINISHED"
-   },
-   {
-    "ag": 0,
-    "away": "Vitória",
-    "date": "2026-12-03T00:30:00Z",
-    "hg": 3,
-    "home": "Vasco da Gama",
-    "status": "FINISHED"
-   }
-  ],
-  "matchday": 38,
+  "last_round": [],
+  "matchday": null,
   "name": "Brasileirão Série A",
   "next_round": [],
-  "settled": true,
+  "settled": false,
   "table": [
    {
     "draw": 10,
@@ -1821,29 +1734,29 @@
    },
    {
     "draw": 6,
-    "ga": 19,
-    "gd": 10,
-    "gf": 29,
-    "lost": 3,
-    "move": 0,
-    "played": 18,
+    "ga": 15,
+    "gd": 15,
+    "gf": 30,
+    "lost": 4,
+    "move": 2,
+    "played": 19,
     "points": 33,
     "position": 4,
-    "team": "Liverpool",
+    "team": "Leeds United",
     "won": 9
    },
    {
     "draw": 6,
-    "ga": 14,
-    "gd": 13,
-    "gf": 27,
-    "lost": 4,
-    "move": 1,
+    "ga": 19,
+    "gd": 10,
+    "gf": 29,
+    "lost": 3,
+    "move": -1,
     "played": 18,
-    "points": 30,
+    "points": 33,
     "position": 5,
-    "team": "Leeds United",
-    "won": 8
+    "team": "Liverpool",
+    "won": 9
    },
    {
     "draw": 8,
@@ -1951,12 +1864,12 @@
    },
    {
     "draw": 7,
-    "ga": 25,
-    "gd": -7,
-    "gf": 18,
-    "lost": 7,
+    "ga": 28,
+    "gd": -9,
+    "gf": 19,
+    "lost": 8,
     "move": 0,
-    "played": 18,
+    "played": 19,
     "points": 19,
     "position": 14,
     "team": "Everton",
